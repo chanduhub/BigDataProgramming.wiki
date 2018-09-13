@@ -1,8 +1,9 @@
-Welcome to the BigDataProgramming wiki!
+Welcome to the Facebook Mutual Friends and Total number of occurrences in MapReduce wiki!
 
 Links : 
 https://youtu.be/jfL-AO55erg
 
+Report for the lab [wordoc](https://github.com/chanduhub/BigDataProgramming/blob/master/Lab1/documentation/lab1%20doc.docx)
 # Task 1 
 
 ### Objective :  
