@@ -8,7 +8,8 @@ https://youtu.be/jfL-AO55erg
 ### Objective :  
 To find Facebook common friends using Map Reduce framework on Apache Hadoop and store the results to a file for easy lookup.
 
-Feautures :  This model can work on huge amounts of data of facebook profiles and find the mutual friends between the users.
+### Feautures :  
+This model can work on huge amounts of data of facebook profiles and find the mutual friends between the users.
 
 # Steps : 
 
@@ -58,9 +59,11 @@ The log files generated while execution are
  
  # Task 2 
 
-# Objective :  To calculate total number of occurrences of each term in all documents, alternatively we can apply any arbitary function on the each term according to the requirement.
+# Objective :  
+To calculate total number of occurrences of each term in all documents, alternatively we can apply any arbitary function on the each term according to the requirement.
 
-# Feautures :  This program can work on huge amounts of log data or any files and bring insights from them.
+# Feautures :  
+This program can work on huge amounts of log data or any files and bring insights from them.
 
 # Steps : 
 
