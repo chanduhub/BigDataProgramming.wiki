@@ -1,9 +1,10 @@
 Welcome to the HIVE, SOLR, CASSANDRA USE CASE wiki!
 
 Links : 
-https://youtu.be/jfL-AO55erg
+https://youtu.be/7uVhoPZ0zWY
 
-Report for the lab wordoc
+Report for the lab [worddoc](https://github.com/chanduhub/BigDataProgramming/blob/master/Lab2/Source/lab2%20doc.docx)
+
 
 Team : 6
 
