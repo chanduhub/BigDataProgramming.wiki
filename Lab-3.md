@@ -13,9 +13,11 @@ Mustafa Bilal (class ID : 15)
 
 # Task 1 
 
-## Objective :  To find Facebook common friends using Apache Spark framework and store the results to a file for easy lookup.
+## Objective :  
+To find Facebook common friends using Apache Spark framework and store the results to a file for easy lookup.
 
-## Feautures :  This model can work on huge amounts of data of facebook profiles and find the mutual friends between the users.
+## Feautures :  
+This model can work on huge amounts of data of facebook profiles and find the mutual friends between the users.
 
 ## Steps : 
 ### Input –
@@ -33,7 +35,7 @@ Mustafa Bilal (class ID : 15)
 Here in input left side to arrow are the users and right side ones are his friends and are bidirectional that means if A is a friend of B then B is a friend of A. And in output file, we can see the mutual friends of any two users.
 
 
-Code :
+### Code :
 
 ![](https://github.com/chanduhub/BigDataProgramming/blob/master/Lab3/documentation/Fc.png)
 
