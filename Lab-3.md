@@ -42,14 +42,16 @@ Here in input left side to arrow are the users and right side ones are his frien
 
 # Task 2 
 
-## Objective :  To analyse FIFA World Cup data using spark DataFrame and spark RDDs.
+## Objective :  
+To analyse FIFA World Cup data using spark DataFrame and spark RDDs.
 
-## Feautures :  This program can work on huge amounts of log data or any files and bring insights from them.
+## Feautures :  
+This program can work on huge amounts of log data or any files and bring insights from them.
 
 ## Steps : 
 ### Input –
 
-[Di](https://github.com/chanduhub/BigDataProgramming/blob/master/Lab3/documentation/Di.png)
+![](https://github.com/chanduhub/BigDataProgramming/blob/master/Lab3/documentation/Di.png)
  
  ### Output –
 
